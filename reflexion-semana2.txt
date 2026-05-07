@@ -1,0 +1,6 @@
+Es importante porque la terminal le permite al desarrollador trabajar de manera más rápida y organizada dentro de un proyecto. 
+Con comandos básicos puede crear carpetas, mover archivos, eliminarlos o navegar entre directorios sin depender solo de la interfaz gráfica.
+Además, muchas herramientas de desarrollo como Git, Node.js o Linux funcionan principalmente desde la terminal, así que saber usarla facilita 
+ejecutar proyectos, instalar dependencias y resolver problemas técnicos.
+También ayuda a mantener una mejor organización del proyecto, especialmente cuando se trabaja en equipo o en proyectos grandes donde 
+hay muchos archivos y carpetas.
